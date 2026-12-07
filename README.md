@@ -1,8 +1,16 @@
+<div align="center">
+
+<img src="docs/images/ste-zht-icon.svg" alt="ste-zht logo" width="128">
+
 # ste-zht：簡化技術中文規範（繁體）
 
-**語言 / Language：** [简体中文](https://github.com/dualface/ste-zh) | 繁體中文
+借鑑航空與工業界嚴謹的 **ASD-STE100**（Simplified Technical English）原則，約束 AI Agent 用清晰、嚴密且無歧義的繁體中文回報工作結果。
 
-一個面向 AI Agent 的任務回報規範 skill。借鑑航空與工業界嚴謹的 **ASD-STE100**（Simplified Technical English，簡化技術英語）原則，約束 Agent 用清晰、嚴密且無歧義的繁體中文回報工作結果。
+[简体中文](https://github.com/dualface/ste-zh) | **繁體中文**
+
+</div>
+
+[![ste-zht - 簡化技術中文規範（繁體）Agent Skill](docs/star-please.png)](https://github.com/dualface/ste-zht)
 
 Agent 的日常回報常常過程冗長、推測含糊，或者漏掉關鍵的驗證證據。開啟 `ste-zht` 後，Agent 將遵循受控繁體中文規範進行回報：**關鍵資訊先行、實證說話、狀態固定、一目瞭然**。
 
@@ -159,10 +167,12 @@ git clone https://github.com/dualface/ste-zht.git ~/.claude/skills/ste-zht
 
 ---
 
-## 作者的其他專案
+## 關於作者與更多專案
 
-歡迎體驗作者 [dualface](https://github.com/dualface) 的其他專案：
+作者：**dualface** — [個人主頁](https://dualface.dev/) | [X (@dualface)](https://x.com/dualface) | [電子郵件](mailto:dualface@gmail.com)
 
-- [Kander](https://github.com/dualface/kander)：規則驅動的多 Agent 看板排程工具，內建獨立稽核與自動化交付門禁。
-- [Ullage](https://github.com/dualface/ullage-cli)：本地守護程序與 CLI 工具，檢視 Claude、ChatGPT、Grok、Cursor 等訂閱的用量。
 - [QuickTUI](https://quicktui.ai/)：適用於各類編碼 Agent 的手機端完整終端，支援自託管直連，單台主機免費。
+- [Kander](https://github.com/dualface/kander)：規則驅動的多 Agent 看板排程工具，內建獨立稽核與自動化交付門禁。
+- [craft-skills](https://github.com/dualface/craft-skills)：面向 AI 編碼 Agent 的純文字工程與產品打磨 Skills（程式碼正確性、介面文案、UI 互動精修）。
+- [ste-zh](https://github.com/dualface/ste-zh)：ASD-STE100 簡化技術中文規範的簡體中文版本，讓 Agent 結論先行、狀態詞固定、實證回報。
+- [Ullage](https://github.com/dualface/ullage-cli)：本地守護程序與 CLI 工具，檢視 Claude、ChatGPT、Grok、Cursor 等訂閱的用量。

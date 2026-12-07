@@ -173,6 +173,8 @@ git clone https://github.com/dualface/ste-zht.git ~/.claude/skills/ste-zht
 
 - [QuickTUI](https://quicktui.ai/)：適用於各類編碼 Agent 的手機端完整終端，支援自託管直連，單台主機免費。
 - [Kander](https://github.com/dualface/kander)：規則驅動的多 Agent 看板排程工具，內建獨立稽核與自動化交付門禁。
+- [Ullage](https://github.com/dualface/ullage-cli)：本地守護程序與 CLI 工具，檢視 Claude、ChatGPT、Grok、Cursor 等訂閱的用量。
+- [ullage-win](https://github.com/dualface/ullage-win)：Windows 桌面懸浮視窗，即時顯示 Ullage 守護程序的各訂閱剩餘額度。
 - [craft-skills](https://github.com/dualface/craft-skills)：面向 AI 編碼 Agent 的純文字工程與產品打磨 Skills（程式碼正確性、介面文案、UI 互動精修）。
 - [ste-zh](https://github.com/dualface/ste-zh)：ASD-STE100 簡化技術中文規範的簡體中文版本，讓 Agent 結論先行、狀態詞固定、實證回報。
-- [Ullage](https://github.com/dualface/ullage-cli)：本地守護程序與 CLI 工具，檢視 Claude、ChatGPT、Grok、Cursor 等訂閱的用量。
+- [ask-user-question](https://github.com/dualface/ask-user-question)：讓 Agent 請使用者決定時優先呼叫結構化提問工具，工具不可用時以固定編號格式列出選項。
